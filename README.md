@@ -18,14 +18,14 @@ Esta aplicación web esta desarrollada con **HTML, CSS y JavaScript** permite re
 - Es una interfaz simple y amigable.  
 ---
 
-## 🛠️ Tecnologías utilizadas  
+## Tecnologías utilizadas  
 - **HTML5** – Estructura del proyecto.  
 - **CSS3** – Estilos y diseño responsivo.  
 - **JavaScript** – Lógica de la aplicación (agregar, mostrar y sortear amigos).  
 - **assets** – Recursos para la aplicación (imágenes, íconos, etc.)
 ---
 
-## 🚀 Cómo ejecutar el proyecto localmente  
+## Cómo ejecutar el proyecto localmente  
 1. Clonar el repositorio:  
 Ejecutar este comando en el terminal (Git Bash):
 
